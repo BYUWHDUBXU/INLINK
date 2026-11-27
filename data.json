@@ -1,0 +1,189 @@
+{
+ "users": {
+  "bharathgowda": {
+   "username": "bharathgowda",
+   "name": "bharath kumar",
+   "first": "bharath",
+   "last": "kumar",
+   "email": "bharathkumarnr017@gmail.com",
+   "prog": "B.Tech",
+   "year": "2nd year",
+   "bio": "New on Inlink.",
+   "salt": "e62945c8aec430d2f9180530cf07ab22",
+   "hash": "a330774ae2fbfb561591b1e39d4ff9df1c691fb28305b5d19632414feeabe6cb",
+   "pic": null,
+   "ts": 1795688196.4836793,
+   "walls": {},
+   "status": "active",
+   "suspension_reason": "",
+   "verified": false,
+   "warned": false,
+   "warn_count": 0
+  },
+  "vasu": {
+   "username": "vasu",
+   "name": "Vashu kumar",
+   "first": "Vashu",
+   "last": "kumar",
+   "email": "bhanwarvishu@gmail.com",
+   "prog": "B.Tech",
+   "year": "2nd year",
+   "bio": "New on Inlink.",
+   "salt": "132c56da36f99f83d8856b24eec5c4b2",
+   "hash": "1374002526a675c62f24a9e99ffff02ed39b24a88624df960347f1d82f9670ac",
+   "pic": null,
+   "ts": 1795688474.8178246,
+   "walls": {},
+   "status": "active",
+   "suspension_reason": "",
+   "verified": false,
+   "warned": false,
+   "warn_count": 0
+  },
+  "hsbhuvan": {
+   "username": "hsbhuvan",
+   "name": "bhuvan hs",
+   "first": "bhuvan",
+   "last": "hs",
+   "email": "bg010039@gmail.com",
+   "prog": "B.Tech",
+   "year": "2nd year",
+   "bio": "New on Inlink.",
+   "salt": "dc3de683d171c4716175b861239b162f",
+   "hash": "5cc4486f7f71a6c855f998d7bc14d4d9df482d54f08064ab1fee2d982c81d455",
+   "pic": null,
+   "ts": 1795688926.247995,
+   "walls": {},
+   "status": "active",
+   "suspension_reason": "",
+   "verified": false,
+   "warned": false,
+   "warn_count": 0
+  }
+ },
+ "posts": [
+  {
+   "id": "e5185387554c",
+   "by": "hsbhuvan",
+   "text": "#chanakya",
+   "att": [
+    {
+     "f": "0a45b0182f64.png",
+     "n": "Screenshot 2026-08-12 123237.png",
+     "k": "image",
+     "s": 523691
+    }
+   ],
+   "ts": 1795689013.8249702,
+   "likes": [],
+   "tags": [
+    "chanakya"
+   ],
+   "shared_from": null,
+   "vis": "all"
+  }
+ ],
+ "comments": [],
+ "connections": [
+  [
+   "bharathgowda",
+   "hsbhuvan"
+  ],
+  [
+   "bharathgowda",
+   "vasu"
+  ],
+  [
+   "hsbhuvan",
+   "vasu"
+  ]
+ ],
+ "requests": [],
+ "messages": [],
+ "notifs": {
+  "bharathgowda": [
+   {
+    "text": "@vasu sent you a connection request",
+    "ts": 1795688821.152782,
+    "seen": true
+   },
+   {
+    "text": "@hsbhuvan sent you a connection request",
+    "ts": 1795689033.740282,
+    "seen": true
+   }
+  ],
+  "vasu": [
+   {
+    "text": "@hsbhuvan sent you a connection request",
+    "ts": 1795689037.270977,
+    "seen": true
+   },
+   {
+    "text": "@hsbhuvan commented: yes\ud83d\ude01",
+    "ts": 1795689052.1096117,
+    "seen": true
+   },
+   {
+    "text": "@hsbhuvan liked your post",
+    "ts": 1795689054.5356526,
+    "seen": true
+   },
+   {
+    "text": "@hsbhuvan sent you a connection request",
+    "ts": 1795689595.1839685,
+    "seen": true
+   },
+   {
+    "text": "@bharathgowda accepted your connection request",
+    "ts": 1795689671.500182,
+    "seen": true
+   }
+  ],
+  "hsbhuvan": [
+   {
+    "text": "@bharathgowda accepted your connection request",
+    "ts": 1795689672.60955,
+    "seen": false
+   },
+   {
+    "text": "@vasu accepted your connection request",
+    "ts": 1795705460.4844346,
+    "seen": false
+   }
+  ]
+ },
+ "admin": {
+  "email": "suhasmanju91@gmail.com",
+  "hash": "831276c9ed8975fec6e5db8b29dec71cff728887a9657a1f9796e75f62f62efb",
+  "salt": "a4de45640da4e6c3af66864f2d0e6da9",
+  "created_at": 1795689804.979326,
+  "last_login": 1795689804.9793272,
+  "failed_attempts": 0,
+  "lockout_until": 0
+ },
+ "reports": [],
+ "announcements": [],
+ "admin_logs": [
+  {
+   "id": "863b2c4c9132",
+   "admin": "suhasmanju91@gmail.com",
+   "action": "ADMIN_SETUP",
+   "target_type": "system",
+   "target_id": "suhasmanju91@gmail.com",
+   "details": "Initial administrator account configured.",
+   "ts": 1795689804.979407
+  }
+ ],
+ "departments": [
+  "B.Tech",
+  "B.Sc",
+  "B.A.",
+  "B.Com",
+  "BBA",
+  "M.Tech",
+  "M.Sc",
+  "MBA",
+  "Ph.D."
+ ]
+}

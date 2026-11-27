@@ -1,0 +1,32 @@
+{
+ "users": {},
+ "posts": [],
+ "comments": [],
+ "connections": [],
+ "requests": [],
+ "messages": [],
+ "notifs": {},
+ "admin": {
+  "email": "suhasmanju91@gmail.com",
+  "hash": null,
+  "salt": null,
+  "created_at": null,
+  "last_login": null,
+  "failed_attempts": 0,
+  "lockout_until": 0
+ },
+ "reports": [],
+ "announcements": [],
+ "admin_logs": [],
+ "departments": [
+  "B.Tech",
+  "B.Sc",
+  "B.A.",
+  "B.Com",
+  "BBA",
+  "M.Tech",
+  "M.Sc",
+  "MBA",
+  "Ph.D."
+ ]
+}
